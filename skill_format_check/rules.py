@@ -1,0 +1,17 @@
+MAX_BYTES = 1000000
+NAME_MAX = 64
+DESCRIPTION_MAX = 1024
+COMPATIBILITY_MAX = 500
+LINES_MAX = 500
+TOKENS_MAX = 5000
+CHARS_PER_TOKEN = 4
+SIX_FIELDS = ("name", "description", "license", "compatibility", "metadata", "allowed-tools")
+RULE_ORDER = ("frontmatter", "name", "fields", "unsupported-yaml", "size")
+RULEBOOKS = ("spec", "ref-validator", "client-guide")
+SEVERITIES = ("error", "warning", "info")
+USAGE = "error: expected SKILL_DIR [SKILL_DIR ...] [--json]"
+FILE_NAMES = ("SKILL.md", "skill.md")
+ASCII_OK = "abcdefghijklmnopqrstuvwxyz0123456789-"
+BOOLEANS = ("true", "false")
+UNREADABLE_START = "[{|>&*!"
+QUOTES = chr(34) + chr(39)
